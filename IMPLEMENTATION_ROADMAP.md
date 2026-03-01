@@ -68,7 +68,7 @@
 
 ### Initialize Git
 ```bash
-cd "Sarvadhnya Layouts"
+cd "Sarvadnya Layouts"
 git init
 git add .
 git commit -m "Initial commit"
@@ -77,7 +77,7 @@ git commit -m "Initial commit"
 ### Create GitHub Repository
 ```bash
 # Create repo on GitHub, then:
-git remote add origin https://github.com/yourusername/sarvadhnya-layouts.git
+git remote add origin https://github.com/yourusername/Sarvadnya-layouts.git
 git branch -M main
 git push -u origin main
 ```
@@ -87,7 +87,7 @@ git push -u origin main
 2. Navigate to Pages
 3. Select source: main branch
 4. Save
-5. Your site will be live at: `https://yourusername.github.io/sarvadhnya-layouts/`
+5. Your site will be live at: `https://yourusername.github.io/Sarvadnya-layouts/`
 
 ---
 

@@ -25,11 +25,5 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // Navbar background on scroll
 window.addEventListener('scroll', () => {
   const navbar = document.getElementById('navbar');
-  if (navbar) {
-    if (window.scrollY > 50) {
-      navbar.classList.add('bg-white', 'shadow-lg');
-    } else {
-      navbar.classList.remove('bg-white', 'shadow-lg');
-    }
-  }
+  // Navbar already has bg-blue-900, no need to toggle
 });

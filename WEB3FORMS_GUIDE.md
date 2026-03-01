@@ -123,7 +123,7 @@ form.addEventListener('submit', async (e) => {
 
 ### Custom Email Subject
 ```html
-<input type="hidden" name="subject" value="New Enquiry from Sarvadhnya Layouts Website">
+<input type="hidden" name="subject" value="New Enquiry from Sarvadnya Layouts Website">
 ```
 
 ### Send Copy to User
@@ -133,7 +133,7 @@ form.addEventListener('submit', async (e) => {
 
 ### Custom From Name
 ```html
-<input type="hidden" name="from_name" value="Sarvadhnya Layouts Website">
+<input type="hidden" name="from_name" value="Sarvadnya Layouts Website">
 ```
 
 ### Redirect After Success
@@ -163,7 +163,7 @@ Add to your form:
 
 Web3Forms will send you emails in this format:
 
-**Subject:** New Enquiry from Sarvadhnya Layouts Website
+**Subject:** New Enquiry from Sarvadnya Layouts Website
 
 **From:** name@email.com
 
@@ -216,7 +216,7 @@ Web3Forms will send you emails in this format:
 For instant contact, add WhatsApp button:
 
 ```html
-<a href="https://wa.me/919876543210?text=Hi, I'm interested in Sarvadhnya Layouts" 
+<a href="https://wa.me/919876543210?text=Hi, I'm interested in Sarvadnya Layouts" 
    target="_blank"
    class="whatsapp-btn">
   Contact on WhatsApp

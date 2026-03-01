@@ -1,4 +1,4 @@
-# Sarvadhnya Layouts
+# Sarvadnya Layouts
 
 Premium NA Plots in Amravati, Maharashtra
 

@@ -1,7 +1,7 @@
-# Sarvadhnya Layouts - Folder Structure
+# Sarvadnya Layouts - Folder Structure
 
 ```
-sarvadhnya-layouts/
+Sarvadnya-layouts/
 │
 ├── index.html                 # Main homepage
 │

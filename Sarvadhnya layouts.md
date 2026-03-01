@@ -1,8 +1,8 @@
-# Sarvadhnya Layouts – Website Requirements Document
+# Sarvadnya Layouts – Website Requirements Document
 
 ## 1. Project Overview
 
-**Business Name:** Sarvadhnya Layouts  
+**Business Name:** Sarvadnya Layouts  
 **Location:** Amravati, Maharashtra  
 **Business Type:** Real Estate Layout Plotting  
 **Website Type:** Static Website  
@@ -20,7 +20,7 @@ To create a visually appealing, graphics-heavy, premium-feel static website that
 - Showcases past and upcoming layout projects
 - Attracts both home builders and investors
 - Generates enquiries via contact form and WhatsApp
-- Positions Sarvadhnya Layouts as a reliable plotting developer in Amravati
+- Positions Sarvadnya Layouts as a reliable plotting developer in Amravati
 
 ---
 
@@ -106,7 +106,7 @@ Since no backend:
 ### 1. Hero Section
 - Full-screen banner
 - Background: Drone shot video or premium land image
-- Company Name: Sarvadhnya Layouts
+- Company Name: Sarvadnya Layouts
 - Tagline (Example):
   "Premium NA Plots in Amravati"
 - CTA Buttons:
@@ -120,7 +120,7 @@ Since no backend:
 Content Includes:
 - Company introduction
 - Vision and mission
-- Why Sarvadhnya Layouts?
+- Why Sarvadnya Layouts?
 - Trust factors:
   - Clear Title
   - Legal Approvals

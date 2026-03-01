@@ -1,4 +1,4 @@
-# Sarvadhnya Layouts - Tech Stack & Architecture
+# Sarvadnya Layouts - Tech Stack & Architecture
 
 ## Tech Stack
 
