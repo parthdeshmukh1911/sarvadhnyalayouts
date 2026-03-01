@@ -34,7 +34,7 @@
 ### 1. Google My Business (CRITICAL)
 **Priority: HIGH**
 - [ ] Go to google.com/business
-- [ ] Create profile for "Sarvadhnya Layouts"
+- [ ] Create profile for "Sarvadnya Layouts"
 - [ ] Add business category: Real Estate Developer
 - [ ] Add address: Amravati, Maharashtra
 - [ ] Add phone number

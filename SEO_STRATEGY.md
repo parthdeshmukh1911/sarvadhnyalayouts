@@ -1,4 +1,4 @@
-# SEO Strategy for Sarvadhnya Layouts
+# SEO Strategy for Sarvadnya Layouts
 
 ## Target Keywords
 1. **Primary Keywords:**
@@ -73,7 +73,7 @@
 
 #### A. Google My Business
 - [ ] Create Google My Business profile
-- [ ] Add business name: "Sarvadhnya Layouts"
+- [ ] Add business name: "Sarvadnya Layouts"
 - [ ] Add address, phone, website
 - [ ] Add business category: Real Estate Developer
 - [ ] Upload photos of projects
@@ -151,7 +151,7 @@ Create blog posts with target keywords:
 {
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
-  "name": "Sarvadhnya Layouts",
+  "name": "Sarvadnya Layouts",
   "image": "URL_TO_LOGO",
   "address": {
     "@type": "PostalAddress",
@@ -178,9 +178,9 @@ Create blog posts with target keywords:
 ### Homepage Content (Add below hero)
 **"Premium Plots and Layouts in Amravati, Maharashtra"**
 
-Sarvadhnya Layouts is the leading real estate developer offering the best plots in Amravati. We specialize in premium NA approved residential layouts with clear legal titles and transparent documentation. Our first project was successfully sold out, making us one of the most trusted names for plots in Amravati.
+Sarvadnya Layouts is the leading real estate developer offering the best plots in Amravati. We specialize in premium NA approved residential layouts with clear legal titles and transparent documentation. Our first project was successfully sold out, making us one of the most trusted names for plots in Amravati.
 
-**Why Choose Sarvadhnya Layouts for Plots in Amravati?**
+**Why Choose Sarvadnya Layouts for Plots in Amravati?**
 - NA Approved Plots
 - Clear Legal Documentation
 - Prime Locations in Amravati
